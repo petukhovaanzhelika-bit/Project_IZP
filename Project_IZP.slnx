@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Project_IZP.ApiService/Project_IZP.ApiService.csproj" />
+  <Project Path="Project_IZP.AppHost/Project_IZP.AppHost.csproj" />
+  <Project Path="Project_IZP.ServiceDefaults/Project_IZP.ServiceDefaults.csproj" />
+  <Project Path="Project_IZP.Web/Project_IZP.Web.csproj" />
+</Solution>
